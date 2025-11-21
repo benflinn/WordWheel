@@ -1,0 +1,191 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@600&display=swap');
+
+:root {
+
+  --target-border: rgb(0, 59, 31);
+
+  --bg-1: rgb(10, 10, 10);
+  --bg-2: rgb(7, 4, 59);
+  --bg-3: rgb(18, 13, 109);
+  --bg-4: rgb(31, 24, 152);
+  --bg-5: rgb(68, 61, 182);
+  --bg-6: rgb(118, 113, 205);
+  --bg-7: rgb(168, 163, 225);
+
+  --good-1: rgb(0, 59, 31);
+  --good-2: rgb(3, 151, 80);
+  --good-3: rgb(98, 205, 154);
+
+  --neutral-1: rgb(85, 65, 0);
+  --neutral-2: rgb(217, 167, 4);
+  --neutral-3: rgb(255, 224, 121);
+
+  --bad-1: rgb(80, 0, 0);
+  --bad-2: rgb(160, 0, 0);
+  --bad-3: rgb(240, 0, 0);
+
+  --gray-1: rgb(50,50,50);
+  --gray-2: rgb(100,100,100);
+  --gray-3: rgb(130,130,130);
+  --gray-4: rgb(160,160,160);
+  --gray-5: rgb(200,200,200);
+}
+
+@keyframes fadeIn {
+  0%,90% { opacity: 0; }
+  20%,50% { opacity: 0.9; }
+}
+
+.fade-in-text {
+  opacity: 0;
+  animation: fadeIn 1.0s;
+}
+
+@keyframes fadeIn2 {
+  0%,90% { opacity: 0; }
+  20%,50% { opacity: 1.0; }
+}
+
+.fade-in-text2 {
+  animation: fadeIn2 10.0s;
+  opacity: 0;
+}
+
+.fixed-center {
+  margin: 0;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  -ms-transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%);
+}
+
+.vertical-center {
+  margin: 0;
+  position: absolute;
+  top: 50%;
+  -ms-transform: translateY(-50%);
+  transform: translateY(-50%);
+}
+
+.center {
+  margin: 0;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  -ms-transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%);
+}
+
+.app {
+  width: 360px;
+  margin: 5px auto;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  color: var(--bg-1);
+
+  background-color: white;
+}
+
+button {
+  font-family: 'Montserrat', sans-serif;
+  background-color: var(--bg-5);
+  border: 2px solid var(--bg-4);
+  border-radius: 5px;
+  color: var(--neutral-3);
+  transition: 0.3s;
+  box-shadow: 0 3px var(--bg-2);
+  text-align: center;
+}
+
+button:hover {
+  background-color: var(--bg-3);
+  border: 2px solid var(--bg-4);
+}
+
+button:active {
+  box-shadow: 0 1px var(--bg-3);
+  transform: translateY(2px);
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+.mainButton {
+  padding: 15px 15px 15px 15px;
+  margin: 3px 3px 3px 3px;
+  font-size: 20px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.target {
+  border-radius: 500px;
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%, 0);
+  border: 1px solid var(--gray-1);
+  margin-top: 60px;
+}
+
+/* Tooltip container */
+.tooltip {
+  position: relative;
+  display: inline-block;
+}
+
+/* Tooltip text */
+.tooltip .tooltiptext {
+  visibility: hidden;
+  width: 120px;
+  background-color: black;
+  color: #fff;
+  text-align: center;
+  padding: 5px 0;
+  border-radius: 6px;
+
+  /* Position the tooltip text - see examples below! */
+  position: absolute;
+  z-index: 1;
+}
+
+/* Show the tooltip text when you mouse over the tooltip container */
+.tooltip:hover .tooltiptext {
+  visibility: visible;
+}
+
+.circle {
+  border-radius: 50%;
+  display: inline-block;
+}
